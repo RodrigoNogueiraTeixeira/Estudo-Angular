@@ -1,0 +1,9 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-card-roxo-button',
+  imports: [],
+  templateUrl: './card-roxo-button.html',
+  styleUrl: './card-roxo-button.css',
+})
+export class CardRoxoButton {}

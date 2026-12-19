@@ -1,0 +1,10 @@
+.card-button {
+  margin-top: 14px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  font-size: 23px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  padding: 10px;
+}
